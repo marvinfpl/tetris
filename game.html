@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vanilla Tetris</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="game-page">
+  <main class="app">
+    <section class="game-panel">
+      <h1>Vanilla Tetris</h1>
+      <div class="board-wrap">
+        <canvas id="board" width="300" height="600" aria-label="Tetris board"></canvas>
+        <div id="overlay" class="overlay hidden" aria-live="polite"></div>
+      </div>
+      <div class="buttons">
+        <button id="startBtn" type="button">Start</button>
+        <button id="pauseBtn" type="button" disabled>Pause</button>
+        <button id="restartBtn" type="button" disabled>Restart</button>
+      </div>
+    </section>
+
+    <aside class="side-panel">
+      <section class="card stats">
+        <h2>Stats</h2>
+        <p>Score: <span id="score">0</span></p>
+        <p>Level: <span id="level">1</span></p>
+        <p>Lines: <span id="lines">0</span></p>
+      </section>
+
+      <section class="card next-piece">
+        <h2>Next Piece</h2>
+        <canvas id="next" width="120" height="120" aria-label="Next piece preview"></canvas>
+      </section>
+
+      <section class="card controls">
+        <h2>Controls</h2>
+        <ul>
+          <li>Left / Right: Move</li>
+          <li>Up or X: Rotate</li>
+          <li>Down: Soft Drop</li>
+          <li>Space: Hard Drop</li>
+          <li>P: Pause / Resume</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <script src="tetris.js"></script>
+</body>
+</html>
